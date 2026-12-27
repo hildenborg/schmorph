@@ -1,0 +1,4 @@
+/* made by tools/mksmp.py */
+enum { SMP_KICK, SMP_SNARE, SMP_TOM, SMP_CRASH, SMP_ZAP, SMP_STAB, SMP_BOOM, SMP_BIGBOOM, SMP_CLANG, SMP_WARP, NSMP };
+static const u32 sample_at[NSMP + 1] = {
+    0, 2878, 7634, 10888, 20902, 26160, 31418, 39178, 53572, 58078, 69970 };
